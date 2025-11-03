@@ -25,7 +25,6 @@
   <li>Adicionar e editar convidados</li>
   <li>Excluir convidados da lista</li>
   <li>Marcar presença (RSVP) individual</li>
-  <li>Gerar relatório simples com número total de confirmados e ausentes</li>
 </ul>
 
 ---
